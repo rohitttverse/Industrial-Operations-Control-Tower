@@ -1,0 +1,77 @@
+:root {
+  --bg: #f4f7fb;
+  --bg-alt: #eef2f7;
+  --surface: #ffffff;
+  --surface-2: #f8fafc;
+  --sidebar: #0f1f33;
+  --sidebar-hover: #18324f;
+  --sidebar-active: #1a3d5f;
+  --text: #1f2d3d;
+  --text-muted: #6b7c8f;
+  --text-light: #9aa8b6;
+  --border: #e3e9ef;
+  --primary: #1a5fa8;
+  --primary-dark: #124a86;
+  --primary-light: #e8f2fb;
+  --accent: #e85d2a;
+  --success: #1f9d63;
+  --success-bg: #eaf7f1;
+  --warning: #d98a00;
+  --warning-bg: #fdf6e3;
+  --danger: #dc3a3a;
+  --danger-bg: #fdeaea;
+  --steel: #5b6b7c;
+  --radius: 12px;
+  --shadow: 0 1px 2px rgba(15, 31, 51, 0.04), 0 4px 12px rgba(15, 31, 51, 0.03);
+  --shadow-lg: 0 8px 24px rgba(15, 31, 51, 0.08);
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, p {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+img, svg {
+  display: block;
+}
